@@ -1,0 +1,224 @@
+{
+  "intrebariUsoare": [
+    {
+      "textIntrebare": "Care este capitala Franței?",
+      "varianteRaspuns": ["Londra", "Berlin", "Paris", "Madrid"],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce mare se află în estul României?",
+      "varianteRaspuns": ["Marea Roșie", "Marea Neagră", "Marea Moartă", "Marea Adriatică"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cât face 7 x 8?",
+      "varianteRaspuns": ["54", "56", "64", "48"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Câte laturi are un triunghi?",
+      "varianteRaspuns": ["2", "3", "4", "5"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine a scris „Amintiri din copilărie”?",
+      "varianteRaspuns": ["Mihai Eminescu", "Ion Creangă", "Vasile Alecsandri", "Ioan Slavici"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cum se numește cățelul din „Dumbrava minunată”?",
+      "varianteRaspuns": ["Patrocle", "Grivei", "Azor", "Bubico"],
+      "indexRaspunsCorect": 0,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine a fost primul domnitor al Principatelor Unite?",
+      "varianteRaspuns": ["Carol I", "Alexandru Ioan Cuza", "Ferdinand I", "Mihai Viteazul"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "În ce an a avut loc Revoluția din România?",
+      "varianteRaspuns": ["1989", "1918", "1945", "1990"],
+      "indexRaspunsCorect": 0,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Pe ce continent se află Egiptul?",
+      "varianteRaspuns": ["Europa", "Asia", "Africa", "America de Sud"],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cât este jumătatea numărului 50?",
+      "varianteRaspuns": ["20", "30", "25", "15"],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine este autorul basmului „Harap-Alb”?",
+      "varianteRaspuns": ["Petre Ispirescu", "Ion Creangă", "Mihai Eminescu", "Ioan Slavici"],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cum se numea regele dacilor învins de Traian?",
+      "varianteRaspuns": ["Burebista", "Duras", "Decebal", "Scorilo"],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    }
+  ],
+  "intrebariMedii": [
+    {
+      "textIntrebare": "Care este cel mai înalt vârf muntos din România?",
+      "varianteRaspuns": ["Omu", "Peleaga", "Moldoveanu", "Negoiu"],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Australiei?",
+      "varianteRaspuns": ["Sydney", "Melbourne", "Canberra", "Perth"],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cât este radical din 144?",
+      "varianteRaspuns": ["10", "12", "14", "16"],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este valoarea numărului roman L?",
+      "varianteRaspuns": ["50", "100", "500", "1000"],
+      "indexRaspunsCorect": 0,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris comedia „O scrisoare pierdută”?",
+      "varianteRaspuns": ["I.L. Caragiale", "Vasile Alecsandri", "B. Ștefănescu Delavrancea", "Camil Petrescu"],
+      "indexRaspunsCorect": 0,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este personajul principal din romanul „Baltagul”?",
+      "varianteRaspuns": ["Ana", "Vitoria Lipan", "Mara", "Otilia"],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "În ce an s-a înfăptuit Marea Unire din România?",
+      "varianteRaspuns": ["1859", "1877", "1918", "1945"],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care domnitor român a câștigat bătălia de la Podul Înalt în 1475?",
+      "varianteRaspuns": ["Mircea cel Bătrân", "Vlad Țepeș", "Ștefan cel Mare", "Ioan de Hunedoara"],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce fluviu traversează orașul Budapesta?",
+      "varianteRaspuns": ["Sena", "Dunărea", "Rin", "Tamisa"],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Câte grade are un unghi drept?",
+      "varianteRaspuns": ["45", "90", "180", "360"],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris poezia „Luceafărul”?",
+      "varianteRaspuns": ["George Coșbuc", "Vasile Alecsandri", "Mihai Eminescu", "Lucian Blaga"],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a ordonat construirea Marelui Zid Chinezesc?",
+      "varianteRaspuns": ["Dinastia Ming", "Qin Shi Huang", "Genghis Han", "Sun Tzu"],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    }
+  ],
+  "intrebariGrele": [
+    {
+      "textIntrebare": "Care este cel mai adânc lac din lume?",
+      "varianteRaspuns": ["Lacul Victoria", "Lacul Baikal", "Lacul Titicaca", "Lacul Superior"],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "În ce țară din America de Sud se află deșertul Atacama?",
+      "varianteRaspuns": ["Chile", "Brazilia", "Argentina", "Columbia"],
+      "indexRaspunsCorect": 0,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Câte grade are suma tuturor unghiurilor unui triunghi?",
+      "varianteRaspuns": ["90", "180", "270", "360"],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cum se numește un poligon cu 12 laturi?",
+      "varianteRaspuns": ["Decagon", "Dodecagon", "Icosagon", "Octogon"],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "În ce an a fost publicat romanul „Ion” de Liviu Rebreanu?",
+      "varianteRaspuns": ["1910", "1920", "1930", "1940"],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este pseudonimul literar al poetului George Andone Vasiliu?",
+      "varianteRaspuns": ["George Bacovia", "Tudor Arghezi", "Ion Minulescu", "Lucian Blaga"],
+      "indexRaspunsCorect": 0,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a fost primul împărat al Romei antice?",
+      "varianteRaspuns": ["Iulius Cezar", "Nero", "Augustus", "Traian"],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care tratat a pus capăt oficial Primului Război Mondial?",
+      "varianteRaspuns": ["Tratatul de la Trianon", "Tratatul de la Versailles", "Tratatul de la Paris", "Tratatul de la Yalta"],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este cel mai mic stat din lume ca suprafață?",
+      "varianteRaspuns": ["Monaco", "San Marino", "Vatican", "Tuvalu"],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este valoarea aproximativă a lui Pi (primele 3 zecimale)?",
+      "varianteRaspuns": ["3.141", "3.145", "3.142", "3.151"],
+      "indexRaspunsCorect": 0,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a scris piesa de teatru avangardistă „Iona”?",
+      "varianteRaspuns": ["Marin Sorescu", "Eugen Ionescu", "Camil Petrescu", "Mihail Sebastian"],
+      "indexRaspunsCorect": 0,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "În ce an a căzut Imperiul Roman de Apus?",
+      "varianteRaspuns": ["395 d.Hr.", "476 d.Hr.", "1054 d.Hr.", "1453 d.Hr."],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    }
+  ]
+}
