@@ -8,7 +8,7 @@ public class ManagerIntrebare : MonoBehaviour
     public TextMeshProUGUI[] texteButoaneRaspuns;
 
     [Header("Legaturi Scripts Globale")]
-    // Am actualizat referința către noul script de viață 3D
+    
     public ViataPlayerInamic managerViata;
     public ManagerSunete managerSunete;
     private IntrebareJSON intrebareCurenta;
@@ -33,18 +33,13 @@ public class ManagerIntrebare : MonoBehaviour
         {
             if (managerSunete != null) managerSunete.JoacaSunetMonstru();
             Debug.Log("<color=green>CORECT!</color> Ai dat " + intrebareCurenta.damage + " damage!");
-            // Folosim noua funcție: dăm damage monstrului, 0 playerului
             managerViata.AplicaDaune(intrebareCurenta.damage, 0);
         }
         else
         {
             if (managerSunete != null) managerSunete.JoacaSunetPlayer();
             Debug.Log("<color=red>GREȘIT!</color>");
-            // Folosim noua funcție: dăm 0 damage monstrului, 20 playerului
             managerViata.AplicaDaune(0, 20);
         }
-
-        // Am șters InapoiLaMeniu(). Acum ManagerViata.AplicaDaune() 
-        // va redeschide automat dificultatea dacă lupta nu s-a terminat!
     }
 }

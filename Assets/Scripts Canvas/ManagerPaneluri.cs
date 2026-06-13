@@ -1,4 +1,5 @@
 ﻿using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class ManagerPaneluri : MonoBehaviour
 {
@@ -6,31 +7,34 @@ public class ManagerPaneluri : MonoBehaviour
     public GameObject panelMeniuPrincipal;
     public GameObject panelDificultate;
     public GameObject panelIntrebare;
+    public GameObject panelCastig;     
+    public GameObject panelPierdere;
 
     [Header("UI-ul pe tot parcursul jocului")]
     public GameObject containerViata;
 
+    [Header("Obiecte din Lume (Final Vis)")]
+    public GameObject patIesire;
+
     void Start()
     {
-        // La începutul jocului 3D, ascundem tot în afară de viață
+        if (panelCastig != null) panelCastig.SetActive(false);
+        if (panelPierdere != null) panelPierdere.SetActive(false);
+        if (patIesire != null) patIesire.SetActive(false);
         IncepeExplorarea();
     }
 
     public void IncepeExplorarea()
     {
-        // Ascundem interfața 2D
         if (panelMeniuPrincipal != null) panelMeniuPrincipal.SetActive(false);
         if (panelDificultate != null) panelDificultate.SetActive(false);
         if (panelIntrebare != null) panelIntrebare.SetActive(false);
-
-        // Lăsăm viața aprinsă pe ecran
+        if (panelCastig != null) panelCastig.SetActive(false);         
+        if (panelPierdere != null) panelPierdere.SetActive(false);
         if (containerViata != null) containerViata.SetActive(true);
 
-        // Ne asigurăm că mouse-ul este blocat pentru a putea mișca camera
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
-
-        // Timpul curge normal ca să ne putem mișca
         Time.timeScale = 1f;
     }
 
@@ -41,10 +45,12 @@ public class ManagerPaneluri : MonoBehaviour
         if (panelIntrebare != null) panelIntrebare.SetActive(false);
         if (containerViata != null) containerViata.SetActive(true);
 
-        // Deblocăm cursorul și oprim mișcarea jucătorului
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
-        Time.timeScale = 0f;
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+
+        // Lăsăm timpul pornit (1f) DOAR dacă scriptul tău de cameră depinde de el pentru rotație.
+        Time.timeScale = 1f;
     }
 
     public void AfiseazaIntrebarea()
@@ -54,8 +60,55 @@ public class ManagerPaneluri : MonoBehaviour
         if (panelIntrebare != null) panelIntrebare.SetActive(true);
         if (containerViata != null) containerViata.SetActive(true);
 
-        // Asigurăm că mouse-ul rămâne vizibil pentru a alege răspunsul A, B, C, D
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible = true;
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        Time.timeScale = 1f;
+    }
+
+    public void AfiseazaCastig()
+    {
+        if (panelCastig != null) panelCastig.SetActive(true);
+        if (containerViata != null) containerViata.SetActive(false);
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        Time.timeScale = 0f;
+    }
+
+    public void OnVictoryOkPressed()
+    {
+        if (panelCastig != null) panelCastig.SetActive(false);
+        if (patIesire != null) patIesire.SetActive(true); 
+
+        IncepeExplorarea();
+    }
+
+    public void AfiseazaPierdere()
+    {
+        if (panelPierdere != null) panelPierdere.SetActive(true);
+        if (containerViata != null) containerViata.SetActive(false);
+        if (panelIntrebare != null) panelIntrebare.SetActive(false);
+
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+        Time.timeScale = 0f;
+    }
+
+    public void OnRestartPressed()
+    {
+        Time.timeScale = 1f; // Resetează timpul, altfel noua încercare va fi complet înghețată!
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void OnQuitPressed()
+    {
+        Debug.Log("Jocul se închide...");
+        Application.Quit(); // Închide aplicația finală (.exe)
+
+        // Oprește modul de testare din Unity Editor dacă te joci în program
+        #if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+        #endif
     }
 }

@@ -11,7 +11,6 @@ public class ManagerSunete : MonoBehaviour
     public AudioClip sunetLovesteMonstru;
     public AudioClip sunetIaDamagePlayer;
 
-    // Aceste funcții vor fi strigate de butoane sau de celelalte scripturi
     public void JoacaSunetButon()
     {
         if (sunetButon != null) sursaAudio.PlayOneShot(sunetButon);

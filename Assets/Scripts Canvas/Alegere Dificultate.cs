@@ -22,15 +22,8 @@ public class AlegereDificultate : MonoBehaviour
 
     public void CalculeazaJetoane(int viataMonstru)
     {
-        // Usor: Jetoane limitate, acoperă doar 25% din viața monstrului
-        // (Folosim CeilToInt ca să rotunjim în sus, să nu primim 0 din greșeală)
         jetoaneUsor = Mathf.CeilToInt((viataMonstru * 0.25f) / daunaUsor);
-
-        // Mediu: Jetoane limitate, acoperă 50% din viața monstrului
         jetoaneMediu = Mathf.CeilToInt((viataMonstru * 0.5f) / daunaMediu);
-
-        // Greu: INFINIT (99). Asta garantează că jucătorul are mereu cu ce să lupte
-        // și previne blocarea jocului dacă a ratat prea multe întrebări anterioare.
         jetoaneGreu = 99;
 
         ActualizeazaStareButoane();

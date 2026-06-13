@@ -55,25 +55,18 @@ public class ControlIntrebari : MonoBehaviour
         else if (dificultate == "Mediu") listaCurenta = toateIntrebarileIncarcate.intrebariMedii;
         else if (dificultate == "Greu") listaCurenta = toateIntrebarileIncarcate.intrebariGrele;
 
-        // Verificăm dacă mai avem întrebări în listă
         if (listaCurenta != null && listaCurenta.Count > 0)
         {
-            // Alegem random
             int indexRandom = Random.Range(0, listaCurenta.Count);
             IntrebareJSON intrebareAleasa = listaCurenta[indexRandom];
 
-            // TRIMITEM ÎNTREBAREA CĂTRE UI
             managerIntrebareUI.SeteazaIntrebarea(intrebareAleasa);
-
-            // ȘTERGEM ÎNTREBAREA CA SĂ NU SE MAI REPTE!
             listaCurenta.RemoveAt(indexRandom);
         }
         else
         {
-            // Dacă ai epuizat toate întrebările din acea dificultate
             Debug.LogWarning("Nu mai sunt întrebări pentru dificultatea: " + dificultate);
 
-            // Reîncărcăm baza de date ca să nu se blocheze jocul
             IncarcaIntrebarileDinFisier();
         }
     }
