@@ -51,6 +51,9 @@ public static class InlocuiestePlayer
         KidsScript ks = kid.GetComponent<KidsScript>();
         if (ks != null) Undo.DestroyObjectImmediate(ks);
 
+        CharacterController cc = kid.GetComponent<CharacterController>();
+        if (cc != null) Undo.DestroyObjectImmediate(cc);
+
         Undo.RegisterCreatedObjectUndo(kid, "Replace Player Visual");
         Debug.Log("Player visual replaced with kid. Scripts and collider preserved.");
     }

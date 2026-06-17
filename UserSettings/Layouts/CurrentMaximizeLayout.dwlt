@@ -47,9 +47,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Game\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 207.2
+    x: 283.2
     y: 79.200005
-    width: 1098.8
+    width: 641.2
     height: 359.6
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -72,7 +72,7 @@ MonoBehaviour:
   m_ShowGizmos: 0
   m_TargetDisplay: 0
   m_ClearColor: {r: 0, g: 0, b: 0, a: 0}
-  m_TargetSize: {x: 1098.8, y: 338.6}
+  m_TargetSize: {x: 641.2, y: 338.6}
   m_TextureFilterMode: 0
   m_TextureHideFlags: 61
   m_RenderIMGUI: 1
@@ -87,8 +87,8 @@ MonoBehaviour:
     m_VRangeLocked: 0
     hZoomLockedByDefault: 0
     vZoomLockedByDefault: 0
-    m_HBaseRangeMin: -439.52002
-    m_HBaseRangeMax: 439.52002
+    m_HBaseRangeMin: -256.48
+    m_HBaseRangeMax: 256.48
     m_VBaseRangeMin: -135.44
     m_VBaseRangeMax: 135.44
     m_HAllowExceedBaseRangeMin: 1
@@ -108,23 +108,23 @@ MonoBehaviour:
       serializedVersion: 2
       x: 0
       y: 21
-      width: 1098.8
+      width: 641.2
       height: 338.6
     m_Scale: {x: 2, y: 2}
-    m_Translation: {x: 549.4, y: 169.3}
+    m_Translation: {x: 320.6, y: 169.3}
     m_MarginLeft: 0
     m_MarginRight: 0
     m_MarginTop: 0
     m_MarginBottom: 0
     m_LastShownAreaInsideMargins:
       serializedVersion: 2
-      x: -274.7
+      x: -160.3
       y: -84.65
-      width: 549.4
+      width: 320.6
       height: 169.3
     m_MinimalGUI: 1
   m_defaultScale: 1
-  m_LastWindowPixelSize: {x: 1373.5, y: 449.5}
+  m_LastWindowPixelSize: {x: 801.5, y: 449.5}
   m_ClearInEditMode: 1
   m_NoCameraWarning: 1
   m_LowResolutionForAspectRatios: 01000000000000000000
@@ -150,7 +150,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1308
+    width: 926.4
     height: 716.8
   m_MinSize: {x: 200, y: 112}
   m_MaxSize: {x: 16192, y: 16192}
@@ -176,7 +176,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 1308
+    width: 926.4
     height: 385.6
   m_MinSize: {x: 200, y: 56}
   m_MaxSize: {x: 16192, y: 8096}
@@ -200,7 +200,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 0
-    width: 207.2
+    width: 283.2
     height: 385.6
   m_MinSize: {x: 201, y: 226}
   m_MaxSize: {x: 4001, y: 4026}
@@ -233,7 +233,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 79.200005
-    width: 206.2
+    width: 282.2
     height: 359.6
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -250,12 +250,13 @@ MonoBehaviour:
     m_DynamicPanelBehavior: 0
   m_SceneHierarchy:
     m_TreeViewState:
-      scrollPos: {x: 0, y: 141.4}
+      scrollPos: {x: 0, y: 0}
       m_SelectedIDs:
-      - m_Data: -282856
+      - m_Data: 408926
       m_LastClickedID:
-        m_Data: -282856
+        m_Data: 408926
       m_ExpandedIDs:
+      - m_Data: -309418
       - m_Data: -262946
       - m_Data: -194678
       - m_Data: -188876
@@ -274,7 +275,14 @@ MonoBehaviour:
       - m_Data: 64740
       - m_Data: 88544
       - m_Data: 103648
+      - m_Data: 103672
       - m_Data: 103690
+      - m_Data: 408642
+      - m_Data: 408746
+      - m_Data: 408780
+      - m_Data: 408790
+      - m_Data: 408830
+      - m_Data: 408926
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -353,9 +361,9 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 207.2
+    x: 283.2
     y: 0
-    width: 1100.8
+    width: 643.2
     height: 385.6
   m_MinSize: {x: 202, y: 226}
   m_MaxSize: {x: 4002, y: 4026}
@@ -386,9 +394,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Scene\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 207.2
+    x: 283.2
     y: 79.200005
-    width: 1098.8
+    width: 641.2
     height: 359.6
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -876,9 +884,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: -76.057846, y: 114.10608, z: 29.827026}
+    m_Target: {x: 549.4, y: 184.97592, z: 0}
     speed: 2
-    m_Value: {x: -76.057846, y: 114.10608, z: 29.827026}
+    m_Value: {x: 549.4, y: 184.97592, z: 0}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -924,17 +932,17 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+    m_Target: {x: 0.3254291, y: -0.15171266, z: 0.052984577, w: 0.93181413}
     speed: 2
-    m_Value: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+    m_Value: {x: 0.3254282, y: -0.15171222, z: 0.052984424, w: 0.93181145}
   m_Size:
-    m_Target: 52.730476
+    m_Target: 134.84943
     speed: 2
-    m_Value: 52.730476
+    m_Value: 134.84943
   m_Ortho:
-    m_Target: 1
+    m_Target: 0
     speed: 2
-    m_Value: 1
+    m_Value: 0
   m_CameraSettings:
     m_Speed: 1.06047
     m_SpeedNormalized: 0.53
@@ -974,23 +982,23 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 1
   m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ConsoleWindow
+  m_Name: ProjectBrowser
   m_EditorClassIdentifier: 
   m_Children: []
   m_Position:
     serializedVersion: 2
     x: 0
     y: 385.6
-    width: 1308
+    width: 926.4
     height: 331.19998
-  m_MinSize: {x: 101, y: 126}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 12}
+  m_MinSize: {x: 231, y: 276}
+  m_MaxSize: {x: 10001, y: 10026}
+  m_ActualView: {fileID: 11}
   m_Panes:
   - {fileID: 11}
   - {fileID: 12}
-  m_Selected: 1
-  m_LastSelected: 0
+  m_Selected: 0
+  m_LastSelected: 1
 --- !u!114 &11
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1014,7 +1022,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 0
     y: 464.80002
-    width: 1307
+    width: 925.4
     height: 305.19998
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1040,7 +1048,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 0
     m_Folders:
-    - Assets/Editor
+    - Assets/RPG Monster DUO PBR Polyart/Textures
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1050,21 +1058,25 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/Editor
+  - Assets/RPG Monster DUO PBR Polyart/Textures
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\Users\danie\Desktop\gui\GIU_Mind_Dungeon
   m_LockTracker:
     m_IsLocked: 0
   m_LastLocalAssetsSearchArea: 0
   m_FolderTreeState:
-    scrollPos: {x: 0, y: 0}
+    scrollPos: {x: 0, y: 114.80002}
     m_SelectedIDs:
-    - m_Data: 75920
+    - m_Data: 75712
     m_LastClickedID:
-      m_Data: 75920
+      m_Data: 75712
     m_ExpandedIDs:
     - m_Data: 0
     - m_Data: 64066
+    - m_Data: 64088
+    - m_Data: 75708
+    - m_Data: 75736
+    - m_Data: 419468
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -1098,9 +1110,11 @@ MonoBehaviour:
       m_Data: 0
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 64066
+    - m_Data: 64088
+    - m_Data: 75708
+    - m_Data: 75736
+    - m_Data: 419468
     - m_Data: 1000000000
-    - m_Data: 2147483647
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1128,9 +1142,9 @@ MonoBehaviour:
       m_ResourceFile: 
   m_ListAreaState:
     m_SelectedInstanceIDs:
-    - m_Data: -198408
-    m_LastClickedInstanceID: -198408
-    m_HadKeyboardFocusLastEvent: 1
+    - m_Data: 408926
+    m_LastClickedInstanceID: 408926
+    m_HadKeyboardFocusLastEvent: 0
     m_ExpandedInstanceIDs:
     - m_Data: 47322
     - m_Data: 47324
@@ -1216,12 +1230,12 @@ MonoBehaviour:
   m_Children: []
   m_Position:
     serializedVersion: 2
-    x: 1308
+    x: 926.4
     y: 0
-    width: 228
+    width: 609.6
     height: 716.8
-  m_MinSize: {x: 276, y: 76}
-  m_MaxSize: {x: 4001, y: 4026}
+  m_MinSize: {x: 275, y: 50}
+  m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -1248,9 +1262,9 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1308
+    x: 926.4
     y: 79.200005
-    width: 227
+    width: 608.6
     height: 690.8
   m_SerializedDataModeController:
     m_DataMode: 0
@@ -1268,7 +1282,7 @@ MonoBehaviour:
   m_ObjectsLockedBeforeSerialization: []
   m_InstanceIDsLockedBeforeSerialization: 
   m_PreviewResizer:
-    m_CachedPref: 160
+    m_CachedPref: -160
     m_ControlHash: -371814159
     m_PrefName: Preview_InspectorPreview
   m_LastInspectedObjectInstanceID: -1

@@ -2025,6 +2025,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 1820696517}
   - {fileID: 217139768}
   - {fileID: 1250281140}
   - {fileID: 30555581}
@@ -3999,6 +4000,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1761731315}
   m_CullTransparentMesh: 1
+--- !u!1 &1820696516
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1820696517}
+  - component: {fileID: 1820696519}
+  - component: {fileID: 1820696518}
+  m_Layer: 0
+  m_Name: FundalMeniu
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1820696517
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1820696516}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1016685496}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1820696518
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1820696516}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 0
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 21300000, guid: 1a7ee8430dd232947835c5be39c6dea1, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &1820696519
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1820696516}
+  m_CullTransparentMesh: 1
 --- !u!1 &1897726366
 GameObject:
   m_ObjectHideFlags: 0
@@ -4056,13 +4132,19 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\"Te-ai trezit \xEEn Mind Dungeon \u2014 un labirint al cunoa\u0219terii
-    unde mon\u0219tri uria\u0219i blocheaz\u0103 singura cale de ie\u0219ire. Singura
-    ta arm\u0103 este mintea ta! Calc\u0103 pe platforma din fa\u021Ba fiec\u0103rui
-    monstru, alege dificultatea \xEEntreb\u0103rii \u0219i r\u0103spunde corect pentru
-    a-i da damage. Fiecare gre\u0219eal\u0103 \xEE\u021Bi cost\u0103 via\u021B\u0103.
-    \xCEnvinge to\u021Bi mon\u0219trii \u0219i elibereaz\u0103-te din temni\u021Ba
-    min\u021Bii!\""
+  m_text: "E t\xE2rziu. Dup\u0103 ore \xEEntregi de \xEEnv\u0103\u021Bat pentru testul
+    de m\xE2ine, oboseala te r\u0103pune \u0219i adormi cu capul pe birou...\nTe
+    treze\u0219ti brusc \xEEntr-un loc straniu: Mind Dungeon!\n\xCEn fa\u021Ba ta
+    se ridic\u0103 \xEEntruchiparea tuturor grijilor legate de test : o broasc\u0103
+    \u021Bestoas\u0103 gigantic\u0103, acoperit\u0103 de \u021Bepi ascu\u021Bi\u021Bi
+    \u0219i protejat\u0103 de o carapace aproape indestructibil\u0103.\nNu o po\u021Bi
+    \xEEnvinge prin for\u021B\u0103. Singura ta arm\u0103 este cunoa\u0219terea.\n\u021Aestoasa
+    te va ataca cu \xEEntreb\u0103ri de cultur\u0103 general\u0103.\n* R\u0103spunde
+    corect \u0219i vei c\xE2\u0219tiga arme puternice cu care s\u0103 love\u0219ti
+    monstrul.\n* R\u0103spunde gre\u0219it \u0219i monstrul te va lovi, f\u0103c\xE2ndu-te
+    s\u0103 pierzi din via\u021B\u0103.\n\xCEnfrunt\u0103-\u021Bi co\u0219marul,
+    dovede\u0219te c\u0103 e\u0219ti preg\u0103tit \u0219i \xEEnvinge bestia.\nLupta
+    \xEEncepe acum!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -4089,8 +4171,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 36
-  m_fontSizeBase: 36
+  m_fontSize: 25
+  m_fontSizeBase: 25
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
