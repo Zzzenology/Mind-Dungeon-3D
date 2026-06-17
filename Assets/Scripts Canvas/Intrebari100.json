@@ -1,0 +1,1108 @@
+{
+  "intrebariUsoare": [
+    {
+      "textIntrebare": "Care este capitala Germaniei?",
+      "varianteRaspuns": [
+        "München",
+        "Hamburg",
+        "Frankfurt",
+        "Berlin"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Câte zile are un an bisect?",
+      "varianteRaspuns": [
+        "364",
+        "365",
+        "366",
+        "367"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Câte continente are Pământul?",
+      "varianteRaspuns": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce planetă este cea mai apropiată de Soare?",
+      "varianteRaspuns": [
+        "Venus",
+        "Mercur",
+        "Marte",
+        "Pământ"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cât este 15 + 27?",
+      "varianteRaspuns": [
+        "40",
+        "41",
+        "42",
+        "44"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este cel mai mare ocean?",
+      "varianteRaspuns": [
+        "Oceanul Atlantic",
+        "Oceanul Indian",
+        "Oceanul Arctic",
+        "Oceanul Pacific"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine a pictat Mona Lisa?",
+      "varianteRaspuns": [
+        "Michelangelo",
+        "Rafael",
+        "Leonardo da Vinci",
+        "Botticelli"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Câte ore are o zi?",
+      "varianteRaspuns": [
+        "12",
+        "18",
+        "24",
+        "36"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este capitala Spaniei?",
+      "varianteRaspuns": [
+        "Barcelona",
+        "Sevilla",
+        "Valencia",
+        "Madrid"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce element chimic are simbolul O?",
+      "varianteRaspuns": [
+        "Osmiu",
+        "Oxigen",
+        "Aur",
+        "Argint"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este cel mai mare planet din sistemul solar?",
+      "varianteRaspuns": [
+        "Saturn",
+        "Neptun",
+        "Uranus",
+        "Jupiter"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce culoare obtii amestecand albastru cu galben?",
+      "varianteRaspuns": [
+        "Portocaliu",
+        "Verde",
+        "Mov",
+        "Maro"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este capitala Italiei?",
+      "varianteRaspuns": [
+        "Milano",
+        "Venetia",
+        "Florenta",
+        "Roma"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce fluviu curge prin Romania si se varsa in Marea Neagra?",
+      "varianteRaspuns": [
+        "Prut",
+        "Siret",
+        "Dunarea",
+        "Olt"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cat este 9 x 9?",
+      "varianteRaspuns": [
+        "72",
+        "81",
+        "90",
+        "63"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este capitala Japoniei?",
+      "varianteRaspuns": [
+        "Osaka",
+        "Tokyo",
+        "Kyoto",
+        "Hiroshima"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce organ pompeaza sangele in corp?",
+      "varianteRaspuns": [
+        "Plamanii",
+        "Ficatul",
+        "Inima",
+        "Stomacul"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este cel mai lung fluviu din lume?",
+      "varianteRaspuns": [
+        "Amazon",
+        "Nil",
+        "Yangtze",
+        "Mississippi"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine a inventat telefonul?",
+      "varianteRaspuns": [
+        "Thomas Edison",
+        "Nikola Tesla",
+        "Alexander Graham Bell",
+        "Guglielmo Marconi"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cate laturi are un hexagon?",
+      "varianteRaspuns": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este cel mai mare desert din lume?",
+      "varianteRaspuns": [
+        "Gobi",
+        "Sahara",
+        "Atacama",
+        "Kalahari"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce element chimic are simbolul Au?",
+      "varianteRaspuns": [
+        "Argint",
+        "Aluminiu",
+        "Cupru",
+        "Aur"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este capitala Angliei?",
+      "varianteRaspuns": [
+        "Manchester",
+        "Edinburgh",
+        "Londra",
+        "Birmingham"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce animal este cel mai rapid de pe Pamant?",
+      "varianteRaspuns": [
+        "Leopardul",
+        "Ghepardul",
+        "Leul",
+        "Calul"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cate secunde are un minut?",
+      "varianteRaspuns": [
+        "30",
+        "45",
+        "60",
+        "100"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce culoare obtii amestecand rosu cu albastru?",
+      "varianteRaspuns": [
+        "Verde",
+        "Portocaliu",
+        "Galben",
+        "Mov"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cate luni are un an?",
+      "varianteRaspuns": [
+        "10",
+        "11",
+        "12",
+        "13"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce planet este cunoscut ca Planeta Rosie?",
+      "varianteRaspuns": [
+        "Venus",
+        "Jupiter",
+        "Marte",
+        "Saturn"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este capitala Chinei?",
+      "varianteRaspuns": [
+        "Shanghai",
+        "Beijing",
+        "Guangzhou",
+        "Wuhan"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cat este 100 - 37?",
+      "varianteRaspuns": [
+        "53",
+        "63",
+        "73",
+        "43"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Ce gaz respiram cel mai mult din aer?",
+      "varianteRaspuns": [
+        "Oxigen",
+        "Dioxid de carbon",
+        "Azot",
+        "Hidrogen"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cate culori are curcubeul?",
+      "varianteRaspuns": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Care este cel mai mic planet din sistemul solar?",
+      "varianteRaspuns": [
+        "Marte",
+        "Venus",
+        "Mercur",
+        "Pluton"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    },
+    {
+      "textIntrebare": "Cine a scris Fata babei si fata mosneagului?",
+      "varianteRaspuns": [
+        "Petre Ispirescu",
+        "Ioan Slavici",
+        "Ion Creanga",
+        "Mihai Eminescu"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 10
+    }
+  ],
+  "intrebariMedii": [
+    {
+      "textIntrebare": "Care este elementul chimic cu numarul atomic 1?",
+      "varianteRaspuns": [
+        "Heliu",
+        "Hidrogen",
+        "Litiu",
+        "Carbon"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris romanul Enigma Otiliei?",
+      "varianteRaspuns": [
+        "Liviu Rebreanu",
+        "Camil Petrescu",
+        "George Calinescu",
+        "Mihail Sadoveanu"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce reprezinta formula chimica H2O?",
+      "varianteRaspuns": [
+        "Dioxid de carbon",
+        "Hidrogen peroxid",
+        "Apa",
+        "Acid sulfuric"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este cel mai inalt munte din lume?",
+      "varianteRaspuns": [
+        "K2",
+        "Everest",
+        "Aconcagua",
+        "Mont Blanc"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce planeta are inele vizibile din spatiu?",
+      "varianteRaspuns": [
+        "Jupiter",
+        "Uranus",
+        "Saturn",
+        "Neptun"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Canadei?",
+      "varianteRaspuns": [
+        "Toronto",
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a descoperit penicilina?",
+      "varianteRaspuns": [
+        "Louis Pasteur",
+        "Marie Curie",
+        "Alexander Fleming",
+        "Robert Koch"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cate oase are corpul uman adult?",
+      "varianteRaspuns": [
+        "156",
+        "206",
+        "256",
+        "306"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este simbolul chimic al fierului?",
+      "varianteRaspuns": [
+        "Fi",
+        "Fe",
+        "Fr",
+        "Fn"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce domn roman a unit Muntenia, Moldova si Transilvania in 1600?",
+      "varianteRaspuns": [
+        "Alexandru cel Bun",
+        "Stefan cel Mare",
+        "Mihai Viteazul",
+        "Vlad Tepes"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a compus Simfonia a 5-a?",
+      "varianteRaspuns": [
+        "Mozart",
+        "Bach",
+        "Beethoven",
+        "Vivaldi"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este cel mai populat oras din Europa?",
+      "varianteRaspuns": [
+        "Paris",
+        "Londra",
+        "Berlin",
+        "Moscova"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce element chimic are simbolul Na?",
+      "varianteRaspuns": [
+        "Azot",
+        "Nichel",
+        "Sodiu",
+        "Neon"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Braziliei?",
+      "varianteRaspuns": [
+        "Rio de Janeiro",
+        "Sao Paulo",
+        "Salvador",
+        "Brasilia"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "In ce an a explodat bomba atomica la Hiroshima?",
+      "varianteRaspuns": [
+        "1943",
+        "1944",
+        "1945",
+        "1946"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cate fete are un cub?",
+      "varianteRaspuns": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a descoperit America in 1492?",
+      "varianteRaspuns": [
+        "Amerigo Vespucci",
+        "Vasco da Gama",
+        "Cristofor Columb",
+        "Ferdinand Magellan"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este cel mai lung lant muntos de pe glob?",
+      "varianteRaspuns": [
+        "Himalaya",
+        "Anzii",
+        "Muntii Stancosi",
+        "Alpii"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce organ din corpul uman produce insulina?",
+      "varianteRaspuns": [
+        "Ficatul",
+        "Rinichii",
+        "Stomacul",
+        "Pancreasul"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris romanul Morometii?",
+      "varianteRaspuns": [
+        "Liviu Rebreanu",
+        "Marin Preda",
+        "Mihail Sadoveanu",
+        "Camil Petrescu"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Argentinei?",
+      "varianteRaspuns": [
+        "Montevideo",
+        "Lima",
+        "Santiago",
+        "Buenos Aires"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este cel mai mare organ al corpului uman?",
+      "varianteRaspuns": [
+        "Ficatul",
+        "Plamanii",
+        "Creierul",
+        "Pielea"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris Divina Comedie?",
+      "varianteRaspuns": [
+        "Petrarca",
+        "Dante Alighieri",
+        "Giovanni Boccaccio",
+        "Virgil"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce tip de triunghi are toate laturile egale?",
+      "varianteRaspuns": [
+        "Isoscel",
+        "Scalen",
+        "Echilateral",
+        "Dreptunghic"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "In ce an a cazut Zidul Berlinului?",
+      "varianteRaspuns": [
+        "1987",
+        "1988",
+        "1989",
+        "1991"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce scriitor a scris romanul Razboi si Pace?",
+      "varianteRaspuns": [
+        "Dostoievski",
+        "Cehov",
+        "Tolstoi",
+        "Turgheniev"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cate planete are sistemul solar?",
+      "varianteRaspuns": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Mexicului?",
+      "varianteRaspuns": [
+        "Guadalajara",
+        "Monterrey",
+        "Puebla",
+        "Ciudad de Mexico"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cate simfonii a compus Beethoven?",
+      "varianteRaspuns": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este simbolul chimic al argintului?",
+      "varianteRaspuns": [
+        "Ar",
+        "Ag",
+        "Al",
+        "Au"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Cine a scris piesa Hamlet?",
+      "varianteRaspuns": [
+        "Christopher Marlowe",
+        "Ben Jonson",
+        "William Shakespeare",
+        "John Milton"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Care este capitala Rusiei?",
+      "varianteRaspuns": [
+        "Sankt Petersburg",
+        "Moscova",
+        "Novosibirsk",
+        "Vladivostok"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 20
+    },
+    {
+      "textIntrebare": "Ce functie are ADN-ul in celula?",
+      "varianteRaspuns": [
+        "Produce energie",
+        "Transporta oxigen",
+        "Stocheaza informatia genetica",
+        "Digera proteinele"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 20
+    }
+  ],
+  "intrebariGrele": [
+    {
+      "textIntrebare": "Care este al 10-lea element chimic din tabelul periodic?",
+      "varianteRaspuns": [
+        "Fluor",
+        "Neon",
+        "Clor",
+        "Argon"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a formulat teoria relativitatii generale?",
+      "varianteRaspuns": [
+        "Niels Bohr",
+        "Max Planck",
+        "Albert Einstein",
+        "Werner Heisenberg"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a scris romanul Ulise (Ulysses)?",
+      "varianteRaspuns": [
+        "Virginia Woolf",
+        "Franz Kafka",
+        "James Joyce",
+        "Samuel Beckett"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce fenomen astronomic descrie curbarea luminii in jurul unui corp masiv?",
+      "varianteRaspuns": [
+        "Efectul Compton",
+        "Lentilarea gravitationala",
+        "Efectul Doppler",
+        "Paralaxe stelara"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "In ce an a murit Mihai Eminescu?",
+      "varianteRaspuns": [
+        "1887",
+        "1889",
+        "1891",
+        "1893"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este al doilea cel mai abundent gaz din atmosfera Pamantului?",
+      "varianteRaspuns": [
+        "Dioxid de carbon",
+        "Oxigen",
+        "Argon",
+        "Heliu"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a pictat Noaptea Instelata?",
+      "varianteRaspuns": [
+        "Pablo Picasso",
+        "Claude Monet",
+        "Vincent van Gogh",
+        "Paul Gauguin"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este capitala Kazahstanului?",
+      "varianteRaspuns": [
+        "Almaty",
+        "Astana",
+        "Biskek",
+        "Taskent"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce particule se afla in nucleul atomului?",
+      "varianteRaspuns": [
+        "Electroni si protoni",
+        "Protoni si neutroni",
+        "Neutroni si electroni",
+        "Quarks si leptoni"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce scriitor roman a primit Premiul Nobel pentru Literatura?",
+      "varianteRaspuns": [
+        "Mircea Eliade",
+        "Emil Cioran",
+        "Eugen Ionescu",
+        "Herta Muller"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care teorema afirma ca suma patratelor catetelor este egala cu patratul ipotenuzei?",
+      "varianteRaspuns": [
+        "Teorema lui Tales",
+        "Teorema lui Pitagora",
+        "Teorema lui Euler",
+        "Teorema lui Fermat"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este legea lui Ohm?",
+      "varianteRaspuns": [
+        "U = R/I",
+        "U = I x R",
+        "I = U x R",
+        "R = U x I"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce filosof a spus Cogito, ergo sum?",
+      "varianteRaspuns": [
+        "Immanuel Kant",
+        "John Locke",
+        "Rene Descartes",
+        "Blaise Pascal"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care a fost primul satelit artificial lansat in spatiu?",
+      "varianteRaspuns": [
+        "Explorer 1",
+        "Luna 1",
+        "Sputnik 1",
+        "Vostok 1"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a descoperit structura dublu-helix a ADN-ului?",
+      "varianteRaspuns": [
+        "Gregor Mendel",
+        "Louis Pasteur",
+        "Watson si Crick",
+        "Rosalind Franklin"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce tratat a pus bazele Uniunii Europene?",
+      "varianteRaspuns": [
+        "Tratatul de la Amsterdam",
+        "Tratatul de la Roma",
+        "Tratatul de la Maastricht",
+        "Tratatul de la Lisabona"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a scris Astfel graiit-a Zarathustra?",
+      "varianteRaspuns": [
+        "Hegel",
+        "Schopenhauer",
+        "Marx",
+        "Nietzsche"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este distanta medie de la Pamant la Luna?",
+      "varianteRaspuns": [
+        "184.000 km",
+        "284.000 km",
+        "384.000 km",
+        "484.000 km"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a scris Don Quijote?",
+      "varianteRaspuns": [
+        "Lope de Vega",
+        "Miguel de Cervantes",
+        "Federico Garcia Lorca",
+        "Francisco de Quevedo"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este rezultatul lui 2 la puterea 10?",
+      "varianteRaspuns": [
+        "512",
+        "1024",
+        "2048",
+        "256"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce filosof a scris Critica ratiunii pure?",
+      "varianteRaspuns": [
+        "Hegel",
+        "Schopenhauer",
+        "Kant",
+        "Nietzsche"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cate perechi de cromozomi are celula umana normala?",
+      "varianteRaspuns": [
+        "20",
+        "23",
+        "26",
+        "46"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este cel mai vechi text scris in limba romana?",
+      "varianteRaspuns": [
+        "Scrisoarea lui Neacsu",
+        "Psaltirea Hurmuzachi",
+        "Evangheliarul slavo-roman",
+        "Codicele Voronetean"
+      ],
+      "indexRaspunsCorect": 0,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce spune prima lege a lui Newton?",
+      "varianteRaspuns": [
+        "Forta este egala cu masa inmultita cu acceleratia",
+        "Un corp ramane in repaus sau miscare uniforma daca nu actioneaza o forta",
+        "La orice actiune exista o reactiune egala si opusa",
+        "Energia nu se pierde, doar se transforma"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cate simfonii a compus Mozart?",
+      "varianteRaspuns": [
+        "21",
+        "31",
+        "41",
+        "51"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce tip de radiatie este utilizata in imagistica RMN?",
+      "varianteRaspuns": [
+        "Raze X",
+        "Raze gamma",
+        "Unde radio",
+        "Lumina UV"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a scris piesa Asteptandu-l pe Godot?",
+      "varianteRaspuns": [
+        "Eugen Ionescu",
+        "Albert Camus",
+        "Jean-Paul Sartre",
+        "Samuel Beckett"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a pictat Capela Sixtina?",
+      "varianteRaspuns": [
+        "Rafael",
+        "Leonardo da Vinci",
+        "Donatello",
+        "Michelangelo"
+      ],
+      "indexRaspunsCorect": 3,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cum se numeste fenomenul prin care lumina se descompune in culori trecand printr-o prisma?",
+      "varianteRaspuns": [
+        "Reflexie",
+        "Refractie",
+        "Dispersie",
+        "Difractie"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care este formula chimica a dioxidului de carbon?",
+      "varianteRaspuns": [
+        "CO",
+        "CO2",
+        "C2O",
+        "C2O3"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Cine a condus expeditia ce a circumnavigat prima data globul?",
+      "varianteRaspuns": [
+        "Cristofor Columb",
+        "Vasco da Gama",
+        "Ferdinand Magellan",
+        "James Cook"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Care a fost primul om care a pasit pe Luna?",
+      "varianteRaspuns": [
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Neil Armstrong",
+        "John Glenn"
+      ],
+      "indexRaspunsCorect": 2,
+      "damage": 40
+    },
+    {
+      "textIntrebare": "Ce lege a gravitatiei universale a formulat Isaac Newton?",
+      "varianteRaspuns": [
+        "Forta de atractie e proportionala cu suma maselor",
+        "Forta de atractie e proportionala cu produsul maselor si invers proportionala cu patratul distantei",
+        "Forta de atractie e egala cu masa inmultita cu viteza",
+        "Forta de atractie scade liniar cu distanta"
+      ],
+      "indexRaspunsCorect": 1,
+      "damage": 40
+    }
+  ]
+}
