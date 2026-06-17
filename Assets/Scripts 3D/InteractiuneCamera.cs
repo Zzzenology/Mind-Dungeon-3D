@@ -4,20 +4,20 @@ using UnityEngine.EventSystems;
 
 public class InteractiuneCamera : MonoBehaviour
 {
-    [Header("Setări Interacțiune")]
+    [Header("Setari Interactiune")]
     public float distantaInteractiune = 100f;
+    public float razaInteractiune = 0.15f;
 
     private Button butonCurent;
     private Camera cameraJoc;
 
     void Start()
     {
-        // Găsim automat camera principală, indiferent pe ce obiect e pus acest script
         cameraJoc = Camera.main;
 
         if (cameraJoc == null)
         {
-            Debug.LogError("EROARE: Nu am găsit nicio cameră cu tag-ul 'MainCamera' în scenă!");
+            Debug.LogError("EROARE: Nu am gasit nicio camera cu tag-ul 'MainCamera' in scena!");
         }
     }
 
@@ -25,17 +25,14 @@ public class InteractiuneCamera : MonoBehaviour
     {
         if (cameraJoc == null) return;
 
-        // SOLUȚIA: Raza pleacă acum STRICT din poziția camerei și în direcția ei reală de vizualizare
         Ray raza = new Ray(cameraJoc.transform.position, cameraJoc.transform.forward);
         RaycastHit hit;
 
-        // Desenăm raza în Scene View. Acum o vei vedea cum pleacă din cameră direct spre butoane!
         Debug.DrawRay(cameraJoc.transform.position, cameraJoc.transform.forward * distantaInteractiune, Color.red);
 
-        if (Physics.Raycast(raza, out hit, distantaInteractiune))
+        if (Physics.SphereCast(raza, razaInteractiune, out hit, distantaInteractiune))
         {
-            // Afișează în consolă exact ce nimerești cu punctul din centru
-            Debug.Log("Punctul de pe ecran țintește: " + hit.collider.name);
+            Debug.Log("Punctul de pe ecran tinteste: " + hit.collider.name);
 
             Button butonLovit = hit.collider.GetComponent<Button>();
 
@@ -45,15 +42,14 @@ public class InteractiuneCamera : MonoBehaviour
                 {
                     ResetareButonAnterior();
                     butonCurent = butonLovit;
-                    butonCurent.Select(); // Aprinde butonul (efect de hover)
+                    butonCurent.Select();
                     Debug.Log("-> [BUTON ACTIVAT VIZUAL]: " + butonCurent.name);
                 }
 
-                // Verificăm apăsarea click-ului stânga
                 if (Input.GetMouseButtonDown(0))
                 {
-                    Debug.Log("-> [S-A APĂSAT CLICK] pe butonul: " + butonCurent.name);
-                    butonCurent.onClick.Invoke(); // Execută funcția din Unity (ex: Schimbă panelul)
+                    Debug.Log("-> [S-A APASAT CLICK] pe butonul: " + butonCurent.name);
+                    butonCurent.onClick.Invoke();
                 }
             }
             else
