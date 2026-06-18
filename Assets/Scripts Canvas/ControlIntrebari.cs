@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using System.Collections.Generic;
 
 [System.Serializable]
@@ -29,45 +29,27 @@ public class ControlIntrebari : MonoBehaviour
     [Header("Intrebarile incarcate in Joc")]
     public StructuraJSON toateIntrebarileIncarcate;
 
-    void Start()
-    {
-        IncarcaIntrebarileDinFisier();
-    }
+    void Start() { IncarcaIntrebarileDinFisier(); }
 
     public void IncarcaIntrebarileDinFisier()
     {
         if (fisierJSON != null)
-        {
             toateIntrebarileIncarcate = JsonUtility.FromJson<StructuraJSON>(fisierJSON.text);
-            Debug.Log("<color=green>Baza de date incarcata cu succes!</color>");
-        }
-        else
-        {
-            Debug.LogError("Nu ai atasat fisierul JSON in Inspector!");
-        }
     }
 
     public void SeteazaDificultate(string dificultate)
     {
-        List<IntrebareJSON> listaCurenta = null;
+        List<IntrebareJSON> lista = null;
+        if (dificultate == "Usor")  lista = toateIntrebarileIncarcate.intrebariUsoare;
+        else if (dificultate == "Mediu") lista = toateIntrebarileIncarcate.intrebariMedii;
+        else if (dificultate == "Greu")  lista = toateIntrebarileIncarcate.intrebariGrele;
 
-        if (dificultate == "Usor") listaCurenta = toateIntrebarileIncarcate.intrebariUsoare;
-        else if (dificultate == "Mediu") listaCurenta = toateIntrebarileIncarcate.intrebariMedii;
-        else if (dificultate == "Greu") listaCurenta = toateIntrebarileIncarcate.intrebariGrele;
-
-        if (listaCurenta != null && listaCurenta.Count > 0)
+        if (lista != null && lista.Count > 0)
         {
-            int indexRandom = Random.Range(0, listaCurenta.Count);
-            IntrebareJSON intrebareAleasa = listaCurenta[indexRandom];
-
-            managerIntrebareUI.SeteazaIntrebarea(intrebareAleasa);
-            listaCurenta.RemoveAt(indexRandom);
+            int idx = Random.Range(0, lista.Count);
+            managerIntrebareUI.SeteazaIntrebarea(lista[idx]);
+            lista.RemoveAt(idx);
         }
-        else
-        {
-            Debug.LogWarning("Nu mai sunt întrebări pentru dificultatea: " + dificultate);
-
-            IncarcaIntrebarileDinFisier();
-        }
+        else IncarcaIntrebarileDinFisier();
     }
 }

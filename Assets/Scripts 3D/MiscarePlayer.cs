@@ -1,61 +1,57 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 public class MiscarePlayer : MonoBehaviour
 {
-    [Header("Setări Mișcare")]
+    [Header("Setari Miscare")]
     public float viteza = 5f;
 
-    [Header("Setări Cameră")]
+    [Header("Setari Camera")]
     public float sensibilitateMouse = 300f;
-    public Transform cameraJucator; 
+    public Transform cameraJucator;
 
     private float rotatieX = 0f;
+    private float timpBlocareMouse = 0.15f;
+
+    [HideInInspector] public bool pozitieBlockata = false;
 
     void Start()
     {
-
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
 
-        // REZOLVARE BIFA 1: Citim rotația exactă a camerei așa cum ai așezat-o tu în Editor.
-        // Astfel, jocul nu o mai forțează să privească fix înainte dacă tu ai înclinat-o spre monstru.
-        if (cameraJucator != null)
-        {
-            Vector3 euler = cameraJucator.localEulerAngles;
-            rotatieX = euler.x;
-
-            // Unity stochează unghiurile de la 0 la 360. Corectăm valorile negative (ex: -10 devine 350)
-            if (rotatieX > 180f) rotatieX -= 360f;
-        }
+        rotatieX = 0f;
+        if (cameraJucator != null) cameraJucator.localRotation = Quaternion.identity;
     }
 
     void Update()
     {
-        // MODIFICARE: Folosim unscaledDeltaTime pentru ca mouse-ul să meargă și când jocul e pus pe pauză/înghețat
-        float mouseX = Input.GetAxis("Mouse X") * sensibilitateMouse * Time.unscaledDeltaTime;
-        float mouseY = Input.GetAxis("Mouse Y") * sensibilitateMouse * Time.unscaledDeltaTime;
+        float mouseX = 0f;
+        float mouseY = 0f;
 
-        if (Time.frameCount < 10)
+        if (timpBlocareMouse > 0f)
         {
-            mouseX = 0f;
-            mouseY = 0f;
+            timpBlocareMouse -= Time.unscaledDeltaTime;
+            Input.GetAxis("Mouse X");
+            Input.GetAxis("Mouse Y");
+        }
+        else
+        {
+            mouseX = Input.GetAxis("Mouse X") * sensibilitateMouse * Time.unscaledDeltaTime;
+            mouseY = Input.GetAxis("Mouse Y") * sensibilitateMouse * Time.unscaledDeltaTime;
         }
 
-        // Camera se va roti ÎNTOTDEAUNA, chiar dacă ai pierdut sau ai câștigat
-        rotatieX -= mouseY;
-        rotatieX = Mathf.Clamp(rotatieX, -90f, 90f);
-        cameraJucator.localRotation = Quaternion.Euler(rotatieX, 0f, 0f);
+        if (Cursor.lockState == CursorLockMode.Locked)
+        {
+            rotatieX -= mouseY;
+            rotatieX = Mathf.Clamp(rotatieX, -90f, 90f);
+            cameraJucator.localRotation = Quaternion.Euler(rotatieX, 0f, 0f);
+            transform.Rotate(Vector3.up * mouseX);
+        }
 
-        transform.Rotate(Vector3.up * mouseX);
-
-        // MODIFICARE: Abia de aici încolo blocăm mișcarea fizică (WASD) dacă jocul e înghețat
-        if (Time.timeScale == 0f) return;
+        if (Time.timeScale == 0f || pozitieBlockata) return;
 
         float miscareX = Input.GetAxis("Horizontal");
         float miscareZ = Input.GetAxis("Vertical");
-
-        Vector3 directie = transform.right * miscareX + transform.forward * miscareZ;
-
-        transform.position += directie * viteza * Time.deltaTime;
+        transform.position += (transform.right * miscareX + transform.forward * miscareZ) * viteza * Time.deltaTime;
     }
 }

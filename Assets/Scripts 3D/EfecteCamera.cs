@@ -33,29 +33,24 @@ public class EfecteCamera : MonoBehaviour
         canvasEfect.renderMode = RenderMode.ScreenSpaceOverlay;
         canvasEfect.sortingOrder = 999;
 
-        GameObject goRosu = new GameObject("OverlayRosu");
-        goRosu.transform.SetParent(canvasGO.transform, false);
-        imagineRosu = goRosu.AddComponent<Image>();
-        imagineRosu.color = new Color(1f, 0f, 0f, 0f);
-        imagineRosu.raycastTarget = false;
-
-        RectTransform rtRosu = goRosu.GetComponent<RectTransform>();
-        rtRosu.anchorMin = Vector2.zero;
-        rtRosu.anchorMax = Vector2.one;
-        rtRosu.sizeDelta = Vector2.zero;
-
-        GameObject goVerde = new GameObject("OverlayVerde");
-        goVerde.transform.SetParent(canvasGO.transform, false);
-        imagineVerde = goVerde.AddComponent<Image>();
-        imagineVerde.color = new Color(0f, 1f, 0f, 0f);
-        imagineVerde.raycastTarget = false;
-
-        RectTransform rtVerde = goVerde.GetComponent<RectTransform>();
-        rtVerde.anchorMin = Vector2.zero;
-        rtVerde.anchorMax = Vector2.one;
-        rtVerde.sizeDelta = Vector2.zero;
+        imagineRosu = CreeazaImaginePeCanvas(canvasGO, "OverlayRosu", new Color(1f, 0f, 0f, 0f));
+        imagineVerde = CreeazaImaginePeCanvas(canvasGO, "OverlayVerde", new Color(0f, 1f, 0f, 0f));
 
         canvasGO.SetActive(false);
+    }
+
+    Image CreeazaImaginePeCanvas(GameObject parinte, string nume, Color culoare)
+    {
+        GameObject go = new GameObject(nume);
+        go.transform.SetParent(parinte.transform, false);
+        Image img = go.AddComponent<Image>();
+        img.color = culoare;
+        img.raycastTarget = false;
+        RectTransform rt = go.GetComponent<RectTransform>();
+        rt.anchorMin = Vector2.zero;
+        rt.anchorMax = Vector2.one;
+        rt.sizeDelta = Vector2.zero;
+        return img;
     }
 
     void LateUpdate()
@@ -88,51 +83,40 @@ public class EfecteCamera : MonoBehaviour
 
             if (timpScurs < durataPunch)
             {
-                float progres = timpScurs / durataPunch;
-                float forta = Mathf.Sin(progres * Mathf.PI);
-                float punchBack = forta * distantaCameraPunchback;
-                float shakeX = Random.Range(-1f, 1f) * intensitateShake;
-                float shakeY = Random.Range(-1f, 1f) * intensitateShake;
 
+                float forta = Mathf.Sin((timpScurs / durataPunch) * Mathf.PI);
                 transform.position = restingWorld
-                    - transform.forward * punchBack
-                    + transform.right * shakeX
-                    + transform.up * shakeY;
+                    - transform.forward * (forta * distantaCameraPunchback)
+                    + transform.right  * (Random.Range(-1f, 1f) * intensitateShake)
+                    + transform.up     * (Random.Range(-1f, 1f) * intensitateShake);
             }
             else
             {
-                float shakeX = Random.Range(-1f, 1f) * intensitateShake * 0.6f;
-                float shakeY = Random.Range(-1f, 1f) * intensitateShake * 0.6f;
+
                 transform.position = restingWorld
-                    + transform.right * shakeX
-                    + transform.up * shakeY;
+                    + transform.right * (Random.Range(-1f, 1f) * intensitateShake * 0.6f)
+                    + transform.up    * (Random.Range(-1f, 1f) * intensitateShake * 0.6f);
             }
         }
         else
         {
             imagineVerde.color = new Color(0f, 1f, 0f, alpha);
-            imagineRosu.color = new Color(1f, 0f, 0f, 0f);
+            imagineRosu.color  = new Color(1f, 0f, 0f, 0f);
         }
     }
 
     public void JoacaEfectGresit(float durata = 2f)
     {
         transform.localPosition = pozitieLocalaOriginala;
-        efectActiv = true;
-        eGresit = true;
-        timpScurs = 0f;
-        durataTotal = durata;
+        efectActiv = true; eGresit = true;
+        timpScurs = 0f; durataTotal = durata;
         durataPunch = Mathf.Min(0.25f, durata);
-        Debug.Log("[EfecteCamera] Red flash started, duration=" + durata);
     }
 
     public void JoacaEfectCorect(float durata = 1f)
     {
         transform.localPosition = pozitieLocalaOriginala;
-        efectActiv = true;
-        eGresit = false;
-        timpScurs = 0f;
-        durataTotal = durata;
-        Debug.Log("[EfecteCamera] Green flash started, duration=" + durata);
+        efectActiv = true; eGresit = false;
+        timpScurs = 0f; durataTotal = durata;
     }
 }

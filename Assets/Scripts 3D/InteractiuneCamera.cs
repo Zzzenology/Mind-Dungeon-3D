@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.EventSystems;
 
@@ -8,6 +8,10 @@ public class InteractiuneCamera : MonoBehaviour
     public float distantaInteractiune = 100f;
     public float razaInteractiune = 0.15f;
 
+    [Tooltip("Layer-urile ignorate de SphereCast (ex: Monstru, Player)")]
+    public LayerMask layerMaskIgnorat = 0;
+
+    private LayerMask layerMaskInteractiune;
     private Button butonCurent;
     private Camera cameraJoc;
 
@@ -15,10 +19,7 @@ public class InteractiuneCamera : MonoBehaviour
     {
         cameraJoc = Camera.main;
 
-        if (cameraJoc == null)
-        {
-            Debug.LogError("EROARE: Nu am gasit nicio camera cu tag-ul 'MainCamera' in scena!");
-        }
+        layerMaskInteractiune = ~layerMaskIgnorat;
     }
 
     void Update()
@@ -28,12 +29,8 @@ public class InteractiuneCamera : MonoBehaviour
         Ray raza = new Ray(cameraJoc.transform.position, cameraJoc.transform.forward);
         RaycastHit hit;
 
-        Debug.DrawRay(cameraJoc.transform.position, cameraJoc.transform.forward * distantaInteractiune, Color.red);
-
-        if (Physics.SphereCast(raza, razaInteractiune, out hit, distantaInteractiune))
+        if (Physics.SphereCast(raza, razaInteractiune, out hit, distantaInteractiune, layerMaskInteractiune))
         {
-            Debug.Log("Punctul de pe ecran tinteste: " + hit.collider.name);
-
             Button butonLovit = hit.collider.GetComponent<Button>();
 
             if (butonLovit != null && butonLovit.interactable)
@@ -43,34 +40,20 @@ public class InteractiuneCamera : MonoBehaviour
                     ResetareButonAnterior();
                     butonCurent = butonLovit;
                     butonCurent.Select();
-                    Debug.Log("-> [BUTON ACTIVAT VIZUAL]: " + butonCurent.name);
                 }
 
-                if (Input.GetMouseButtonDown(0))
-                {
-                    Debug.Log("-> [S-A APASAT CLICK] pe butonul: " + butonCurent.name);
-                    butonCurent.onClick.Invoke();
-                }
+                if (Input.GetMouseButtonDown(0)) butonCurent.onClick.Invoke();
             }
-            else
-            {
-                ResetareButonAnterior();
-            }
+            else ResetareButonAnterior();
         }
-        else
-        {
-            ResetareButonAnterior();
-        }
+        else ResetareButonAnterior();
     }
 
     void ResetareButonAnterior()
     {
         if (butonCurent != null)
         {
-            if (EventSystem.current != null)
-            {
-                EventSystem.current.SetSelectedGameObject(null);
-            }
+            if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(null);
             butonCurent = null;
         }
     }

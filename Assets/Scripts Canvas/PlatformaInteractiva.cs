@@ -1,29 +1,22 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 public class PlatformaInteractiva : MonoBehaviour
 {
-    [Header("Referințe")]
+    [Header("Referinte")]
     public ManagerPaneluri managerulDePaneluri;
     public AlegereDificultate scriptDificultate;
     public ManagerSunete managerSunete;
 
-    [Header("Setări")]
-    public int viataAcestMonstru = 200; // Poți pune 300 pentru un Boss
+    [Header("Setari")]
+    public int viataAcestMonstru = 200;
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
-        {
-            // 1. Calculăm jetoanele special pentru acest monstru
+        if (!other.CompareTag("Player")) return;
 
-            if (managerSunete != null) managerSunete.JoacaSunetPlatforma();
-            scriptDificultate.CalculeazaJetoane(viataAcestMonstru);
-
-            // 2. Deschidem meniul
-            managerulDePaneluri.AfiseazaDificultate();
-
-            // Dezactivăm platforma să nu o mai călcăm o dată din greșeală
-            this.gameObject.SetActive(false);
-        }
+        if (managerSunete != null) managerSunete.JoacaSunetPlatforma();
+        scriptDificultate.CalculeazaJetoane(viataAcestMonstru);
+        managerulDePaneluri.AfiseazaDificultate();
+        gameObject.SetActive(false);
     }
 }

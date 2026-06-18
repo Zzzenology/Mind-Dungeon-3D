@@ -2,18 +2,15 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
-/// <summary>
-/// Controleaza toate panelurile din scena de Meniu Principal.
-/// Atasaza-l pe un GameObject gol numit "ManagerMeniu" in scena MainMenu.
-/// </summary>
 public class ManagerMeniu : MonoBehaviour
 {
     [Header("Paneluri Meniu")]
-    public GameObject panelMeniuPrincipal;  // butoane Play / Options / Quit
-    public GameObject panelOptiuni;          // slidere volum
-    public GameObject panelPoveste;          // descrierea povestii + buton Start
+    public GameObject panelMeniuPrincipal;
+    public GameObject panelOptiuni;
+    public GameObject panelPoveste;
+    public GameObject panelFinal;
 
-    [Header("Slidere Volum (din Panel Optiuni)")]
+    [Header("Slidere Volum")]
     public Slider sliderMuzica;
     public Slider sliderSFX;
 
@@ -22,40 +19,36 @@ public class ManagerMeniu : MonoBehaviour
     public AudioClip sunetButon;
 
     [Header("Indexul scenei de joc in Build Settings")]
-    public int indexScenaJoc = 1; // 0 = MainMenu, 1 = SampleScene
+    public int indexScenaJoc = 1;
 
     void Start()
     {
-        // Stare initiala: afisam doar meniul principal
-        AfiseazaDoar(panelMeniuPrincipal);
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible   = true;
 
-        // Initializam sliderele cu valorile salvate
+        if (PlayerPrefs.GetInt("JocTerminat", 0) == 1)
+        {
+            PlayerPrefs.SetInt("JocTerminat", 0);
+            PlayerPrefs.Save();
+            AfiseazaDoar(panelFinal);
+        }
+        else AfiseazaDoar(panelMeniuPrincipal);
+
         if (ManagerAudio.Instance != null)
         {
             if (sliderMuzica != null) sliderMuzica.value = ManagerAudio.Instance.VolumeMusica;
             if (sliderSFX    != null) sliderSFX.value    = ManagerAudio.Instance.VolumeSFX;
         }
-
-        // Mouse liber in meniu
-        Cursor.lockState = CursorLockMode.None;
-        Cursor.visible   = true;
     }
 
-    // ── Butoane Meniu Principal ───────────────────────────────────────────
+    public void OnPlayApasat()       { AfiseazaDoar(panelPoveste); }
+    public void OnOptiuniApasat()    { AfiseazaDoar(panelOptiuni); }
+    public void OnInapoiDinPoveste() { AfiseazaDoar(panelMeniuPrincipal); }
+    public void OnInapoiDinOptiuni() { AfiseazaDoar(panelMeniuPrincipal); }
+    public void OnInapoiLaMeniu()    { AfiseazaDoar(panelMeniuPrincipal); }
 
-    // Buton PLAY → arata panelul cu povestea
-    public void OnPlayApasat()
-    {
-        AfiseazaDoar(panelPoveste);
-    }
+    public void OnIncarcaJocul() { SceneManager.LoadScene(indexScenaJoc); }
 
-    // Buton OPTIONS
-    public void OnOptiuniApasat()
-    {
-        AfiseazaDoar(panelOptiuni);
-    }
-
-    // Buton QUIT
     public void OnIesireApasat()
     {
         Application.Quit();
@@ -64,57 +57,20 @@ public class ManagerMeniu : MonoBehaviour
 #endif
     }
 
-    // ── Butoane Panel Poveste ─────────────────────────────────────────────
-
-    // Buton INAPOI din Poveste → reintoarce la meniu principal
-    public void OnInapoiDinPoveste()
-    {
-        AfiseazaDoar(panelMeniuPrincipal);
-    }
-
-    // Buton INCEPE AVENTURA → incarca scena de joc
-    public void OnIncarcaJocul()
-    {
-        SceneManager.LoadScene(indexScenaJoc);
-    }
-
-    // ── Butoane Panel Optiuni ─────────────────────────────────────────────
-
-    // Buton INAPOI din Optiuni → reintoarce la meniu principal
-    public void OnInapoiDinOptiuni()
-    {
-        AfiseazaDoar(panelMeniuPrincipal);
-    }
-
-    // Slider Muzica → OnValueChanged
-    public void OnMuzicaSchimbata(float val)
-    {
-        if (ManagerAudio.Instance != null) ManagerAudio.Instance.SetVolumeMusica(val);
-    }
-
-    // Slider SFX → OnValueChanged
-    public void OnSFXSchimbat(float val)
-    {
-        if (ManagerAudio.Instance != null) ManagerAudio.Instance.SetVolumeSFX(val);
-    }
-
-    // ── Sunet ─────────────────────────────────────────────────────────────
+    public void OnMuzicaSchimbata(float val) { if (ManagerAudio.Instance != null) ManagerAudio.Instance.SetVolumeMusica(val); }
+    public void OnSFXSchimbat(float val)     { if (ManagerAudio.Instance != null) ManagerAudio.Instance.SetVolumeSFX(val); }
 
     public void JoacaSunetButon()
     {
         if (sunetButon != null && sursaAudio != null)
-        {
-            float vol = ManagerAudio.Instance != null ? ManagerAudio.Instance.VolumeSFX : 1f;
-            sursaAudio.PlayOneShot(sunetButon, vol);
-        }
+            sursaAudio.PlayOneShot(sunetButon, ManagerAudio.Instance != null ? ManagerAudio.Instance.VolumeSFX : 1f);
     }
-
-    // ── Helper ────────────────────────────────────────────────────────────
 
     private void AfiseazaDoar(GameObject panelActiv)
     {
         if (panelMeniuPrincipal != null) panelMeniuPrincipal.SetActive(panelMeniuPrincipal == panelActiv);
         if (panelOptiuni        != null) panelOptiuni.SetActive(panelOptiuni               == panelActiv);
         if (panelPoveste        != null) panelPoveste.SetActive(panelPoveste               == panelActiv);
+        if (panelFinal          != null) panelFinal.SetActive(panelFinal                   == panelActiv);
     }
 }
